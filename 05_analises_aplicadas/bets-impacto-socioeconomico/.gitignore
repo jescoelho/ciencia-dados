@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+# séries brutas baixadas por `make fetch` (~16 MB)
+data/raw/

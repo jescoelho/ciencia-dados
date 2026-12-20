@@ -47,6 +47,7 @@ Os módulos ativos têm link para seu próprio README, onde estão as análises 
 | NLP | Linguagem natural | — |
 | IA Generativa | [LLMs e difusão](04_ia_generativa/llms_difusao/README.md) | Modelos generativos · VAEs · GANs · Transformers · LLMs · Difusão |
 | Aprendizado por Reforço | Políticas e agentes | — |
+| Análises aplicadas | [Bets: impacto socioeconômico](05_analises_aplicadas/bets-impacto-socioeconomico/README.md) | Pix · séries do BC e do IBGE · sazonalidade · limites da inferência |
 
 ---
 
