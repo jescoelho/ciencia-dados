@@ -1,0 +1,304 @@
+{
+ "bets_proxy": {
+  "sep26_bi": 25.076934044919998,
+  "oct26_bi": 2.75645993457,
+  "nov26_bi": 3.2149064642800003,
+  "base_jan_ago26_bi": 31.715127146158753,
+  "queda_out_vs_set_pct": -89.00798666363126,
+  "queda_outnov_vs_base_pct": -90.58593337600219,
+  "reducao_mensal_bi": 28.729443946733753,
+  "total_2025_bi": 415.8249557166199,
+  "qtd_oct_vs_sep_pct": -92.28356101969212
+ },
+ "setores": [
+  {
+   "secao": "R - Artes, cultura, esporte e recreacao",
+   "cod": "R",
+   "out": -2.479,
+   "nov": -0.006,
+   "ruido": 0.333,
+   "z_out": -7.451,
+   "z_nov": -0.017,
+   "valor_set_bi": 25.077
+  },
+  {
+   "secao": "P - Educacao",
+   "cod": "P",
+   "out": -0.256,
+   "nov": 0.013,
+   "ruido": 0.1,
+   "z_out": -2.553,
+   "z_nov": 0.131,
+   "valor_set_bi": 6.171
+  },
+  {
+   "secao": "S - Outras atividades de servicos",
+   "cod": "S",
+   "out": -0.07,
+   "nov": -0.004,
+   "ruido": 0.042,
+   "z_out": -1.657,
+   "z_nov": -0.082,
+   "valor_set_bi": 8.846
+  },
+  {
+   "secao": "D - Eletricidade e gas",
+   "cod": "D",
+   "out": -0.06,
+   "nov": -0.043,
+   "ruido": 0.041,
+   "z_out": -1.49,
+   "z_nov": -1.068,
+   "valor_set_bi": 5.976
+  },
+  {
+   "secao": "E - Agua, esgoto, atividades de gestao de ",
+   "cod": "E",
+   "out": -0.041,
+   "nov": -0.026,
+   "ruido": 0.046,
+   "z_out": -0.892,
+   "z_nov": -0.572,
+   "valor_set_bi": 2.226
+  },
+  {
+   "secao": "G - Comercio, reparacao de veiculos automo",
+   "cod": "G",
+   "out": -0.044,
+   "nov": 0.006,
+   "ruido": 0.053,
+   "z_out": -0.837,
+   "z_nov": 0.121,
+   "valor_set_bi": 118.881
+  },
+  {
+   "secao": "Q - Saude humana e servicos sociais",
+   "cod": "Q",
+   "out": -0.046,
+   "nov": 0.02,
+   "ruido": 0.071,
+   "z_out": -0.647,
+   "z_nov": 0.276,
+   "valor_set_bi": 7.474
+  },
+  {
+   "secao": "L - Atividades imobiliarias",
+   "cod": "L",
+   "out": -0.053,
+   "nov": 0.051,
+   "ruido": 0.094,
+   "z_out": -0.57,
+   "z_nov": 0.545,
+   "valor_set_bi": 4.903
+  },
+  {
+   "secao": "N - Atividades administrativas e servicos ",
+   "cod": "N",
+   "out": -0.031,
+   "nov": 0.045,
+   "ruido": 0.069,
+   "z_out": -0.457,
+   "z_nov": 0.659,
+   "valor_set_bi": 39.71
+  },
+  {
+   "secao": "H - Transporte, armazenagem e correio",
+   "cod": "H",
+   "out": -0.029,
+   "nov": 0.028,
+   "ruido": 0.077,
+   "z_out": -0.378,
+   "z_nov": 0.363,
+   "valor_set_bi": 6.746
+  },
+  {
+   "secao": "C - Industrias de transformacao",
+   "cod": "C",
+   "out": -0.029,
+   "nov": 0.148,
+   "ruido": 0.081,
+   "z_out": -0.36,
+   "z_nov": 1.828,
+   "valor_set_bi": 15.63
+  },
+  {
+   "secao": "J - Informação e comunicação",
+   "cod": "J",
+   "out": -0.046,
+   "nov": 0.189,
+   "ruido": 0.152,
+   "z_out": -0.301,
+   "z_nov": 1.246,
+   "valor_set_bi": 17.235
+  },
+  {
+   "secao": "I - Alojamento e alimentacao",
+   "cod": "I",
+   "out": 0.001,
+   "nov": -0.039,
+   "ruido": 0.034,
+   "z_out": 0.036,
+   "z_nov": -1.164,
+   "valor_set_bi": 10.407
+  },
+  {
+   "secao": "F - Construcao",
+   "cod": "F",
+   "out": 0.028,
+   "nov": -0.032,
+   "ruido": 0.073,
+   "z_out": 0.378,
+   "z_nov": -0.443,
+   "valor_set_bi": 9.372
+  },
+  {
+   "secao": "A - Agricultura, pecuaria, producao flores",
+   "cod": "A",
+   "out": 0.048,
+   "nov": 0.031,
+   "ruido": 0.125,
+   "z_out": 0.38,
+   "z_nov": 0.248,
+   "valor_set_bi": 2.426
+  },
+  {
+   "secao": "M - Atividades profissionais, cientificas ",
+   "cod": "M",
+   "out": 0.103,
+   "nov": -0.151,
+   "ruido": 0.196,
+   "z_out": 0.526,
+   "z_nov": -0.77,
+   "valor_set_bi": 40.809
+  },
+  {
+   "secao": "K - Atividades financeiras, de seguros e s",
+   "cod": "K",
+   "out": 0.155,
+   "nov": -0.052,
+   "ruido": 0.106,
+   "z_out": 1.467,
+   "z_nov": -0.487,
+   "valor_set_bi": 46.512
+  }
+ ],
+ "fora_de_R": {
+  "surpresa_out_pct": 0.5828056038937435,
+  "surpresa_nov_pct": -0.08241501676192753,
+  "ruido_pct": 4.918489886054744,
+  "excedente_out_bi": 2.123614571411255,
+  "excedente_nov_bi": -0.30744412690228273
+ },
+ "pix_pf_total": {
+  "QT_PagadorPF": {
+   "out_pct": -2.5571908558230216,
+   "nov_pct": -3.8677600568532644,
+   "ruido_pct": 2.440952685093989,
+   "z_out": -1.0741478649209226,
+   "z_nov": -1.635629011989152,
+   "yoy_set": 15.842354606030717,
+   "yoy_out": 16.86981129569285,
+   "yoy_nov": 11.512184173065876
+  },
+  "VL_PagadorPF": {
+   "out_pct": -1.017043527182926,
+   "nov_pct": -2.832219800239544,
+   "ruido_pct": 3.745925201529743,
+   "z_out": -0.2779766604976373,
+   "z_nov": -0.7812711211351138,
+   "yoy_set": 11.952393760754521,
+   "yoy_out": 15.70634161476181,
+   "yoy_nov": 11.777857507290722
+  }
+ },
+ "varejo": [
+  {
+   "atividade": "Varejo total",
+   "yoy_set": 1.71,
+   "yoy_out": 1.74,
+   "mudanca_pp": 0.03,
+   "ruido_pp": 2.65,
+   "z": 0.01
+  },
+  {
+   "atividade": "Supermercados e alimentos",
+   "yoy_set": 1.6,
+   "yoy_out": 3.86,
+   "mudanca_pp": 2.26,
+   "ruido_pp": 4.19,
+   "z": 0.54
+  },
+  {
+   "atividade": "Vestuário e calçados",
+   "yoy_set": 2.69,
+   "yoy_out": -0.82,
+   "mudanca_pp": -3.52,
+   "ruido_pp": 4.46,
+   "z": -0.79
+  },
+  {
+   "atividade": "Móveis e eletrodomésticos",
+   "yoy_set": -12.09,
+   "yoy_out": -13.59,
+   "mudanca_pp": -1.5,
+   "ruido_pp": 6.09,
+   "z": -0.25
+  },
+  {
+   "atividade": "Farmácia e perfumaria",
+   "yoy_set": 5.01,
+   "yoy_out": 2.99,
+   "mudanca_pp": -2.02,
+   "ruido_pp": 3.01,
+   "z": -0.67
+  },
+  {
+   "atividade": "Combustíveis",
+   "yoy_set": 4.57,
+   "yoy_out": 1.89,
+   "mudanca_pp": -2.69,
+   "ruido_pp": 3.29,
+   "z": -0.82
+  },
+  {
+   "atividade": "Outros artigos pessoais",
+   "yoy_set": 2.03,
+   "yoy_out": 0.38,
+   "mudanca_pp": -1.65,
+   "ruido_pp": 7.27,
+   "z": -0.23
+  }
+ ],
+ "credito": {
+  "comprometimento_renda": {
+   "ultimo": 29.02,
+   "mes": "2026-09-01",
+   "set26": 29.02,
+   "set25": 27.77
+  },
+  "endividamento_ex_habitacional": {
+   "ultimo": 30.84,
+   "mes": "2026-09-01",
+   "set26": 30.84,
+   "set25": 30.69
+  },
+  "endividamento_total": {
+   "ultimo": 50.02,
+   "mes": "2026-09-01",
+   "set26": 50.02,
+   "set25": 49.11
+  },
+  "inadimplencia_pf_livres": {
+   "ultimo": 8.2,
+   "mes": "2026-10-01",
+   "set26": 8.1,
+   "set25": 6.89
+  },
+  "inadimplencia_pf_total": {
+   "ultimo": 6.13,
+   "mes": "2026-10-01",
+   "set26": 5.99,
+   "set25": 4.89
+  }
+ }
+}
